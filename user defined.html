@@ -1,0 +1,22 @@
+<script>
+    let size = parseInt(prompt("size"))
+    let a = []
+    let b = []
+    for (let i = 1; i <= size; i++)
+    {
+        a[i] = prompt("elements")
+
+
+        document.write("[" + a[i] + "]")
+
+
+    }
+    for (let j = 1; j <= size; j++)
+    {
+        b[j] = prompt("sec elements")
+        document.write("[" + b[j] + "]")
+
+    }
+    document.write(a[i].concat(b[j])+"concat")
+
+</script>

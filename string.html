@@ -1,0 +1,10 @@
+<script>
+    let arr1 = ["AB", "CD", "EF", "GH", "IJ", "KL", "MN", "OP", "QR", "ST"]
+    let arr2 = ["YZ,WX,UV,ST,QR,OP,MN,KL,IJ,GH,EF,CD,AB"]
+    let e = arr2.concat(arr1)
+    let a = arr1.slice(2, 5)
+    let b=e.splice(1,2,2)
+    document.write("concat" + e + "<br>" + "slice" + a+"<br>"+e)
+
+
+</script>

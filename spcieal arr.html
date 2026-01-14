@@ -1,0 +1,19 @@
+<script>
+	var sum = 0;
+	var product = 1;
+	var arr=[6,10]
+	for (j=0;j<arr.length;j++)
+	{
+	var n=arr[j];
+	while (n > 0)
+	{
+		var rem = n % 10
+		var product = product * rem
+		var sum = sum + rem
+		var n = parseInt(n / 10)
+		var number = product + sum
+		document.write("Two special number" + number + "<br>")
+	}
+	}
+
+</script>
